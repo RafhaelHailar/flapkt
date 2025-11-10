@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">FlapKT</string>
+    <string name="intro_boys">Hello Manuel!</string>
+    <string name="someday">Lobotomous</string>
+    <string name="score_text">Score: %1$d</string>
+    <string name="game_over_text">Game Over</string>
+    <string name="reset_game_text">Reset</string>
+</resources>
